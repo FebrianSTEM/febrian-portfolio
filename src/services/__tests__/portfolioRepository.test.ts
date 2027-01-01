@@ -28,7 +28,7 @@ describe('PortfolioRepository', () => {
 
   it('should retrieve experiences and experience by id', () => {
     const experiences = portfolioRepository.getExperiences();
-    expect(experiences.length).toBe(5);
+    expect(experiences.length).toBe(6);
     const vlink = portfolioRepository.getExperienceById('vlink');
     expect(vlink).toBeDefined();
     expect(vlink?.company).toBe('VLink Consulting');

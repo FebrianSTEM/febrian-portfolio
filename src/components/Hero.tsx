@@ -158,7 +158,7 @@ export const Hero: React.FC = () => {
               {/* Download Real CV */}
               <a
                 href={PORTFOLIO_DATA.personal.cvFileUrl}
-                download="CV_Muhammad_Febrian_Maulana_2026.pdf"
+                download="CV_Muhammad_Febrian_Maulana_2027.pdf"
                 className="flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 font-semibold text-sm transition-all hover:-translate-y-0.5"
               >
                 <Download className="w-4 h-4 text-cyan-400" />

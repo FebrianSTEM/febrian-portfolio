@@ -32,12 +32,12 @@ export const PORTFOLIO_DATA: PortfolioData = {
     email: "m.febrian.ee@gmail.com",
     githubUrl: "https://github.com/FebrianSTEM",
     linkedinUrl: "https://linkedin.com/in/muhammad-febrian-maulana",
-    cvFileUrl: `${import.meta.env.BASE_URL}CV_Muhammad_Febrian_Maulana_2026.pdf`,
+    cvFileUrl: `${import.meta.env.BASE_URL}CV_Muhammad_Febrian_Maulana_2027.pdf`,
     summary: "Experienced Software Engineer skilled in full-stack app development, enterprise microservices, and database optimization. Proficient across the entire SDLC (Waterfall & Agile methodology) with deep expertise in C#, Java, Python, and Matlab. Passionate about applying software engineering and computer science to build robust, scalable business platforms.",
     metrics: [
       { label: "Processing Speedup", value: "98.3%", highlight: "Reduced batch scheduler time from >1hr to <1min for 155k+ records" },
       { label: "Years Experience", value: "7+ Years", highlight: "Enterprise systems, Banking, Healthcare & Payment Gateways" },
-      { label: "Core Stack", value: ".NET 8 / C#", highlight: "Java, Python, SQL Server, AWS, PostgreSQL, Kafka" },
+      { label: "Core Stack", value: ".NET 10 / C#", highlight: "Java, Python, SQL Server, AWS, PostgreSQL, Kafka" },
     ]
   },
   skills: [
@@ -47,15 +47,15 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       category: "Frameworks & Backend",
-      items: ["ASP.NET", "ASP.NET Core / .NET 8", "WebForms", "MVC", "Spring Boot", "Maven"]
+      items: ["ASP.NET", "ASP.NET Core / .NET 8 & 10", "WebForms", "MVC", "Spring Boot", "Maven"]
     },
     {
       category: "APIs & Protocols",
-      items: ["REST API", "gRPC", "SOAP", "Microservices Architecture"]
+      items: ["REST API", "gRPC", "SOAP", "Microservices Architecture", "Azure API Management"]
     },
     {
       category: "Databases & Caching",
-      items: ["SQL Server", "PostgreSQL", "MongoDB", "Oracle", "Redis"]
+      items: ["SQL Server", "PostgreSQL", "MongoDB", "Oracle", "Redis", "Cosmos DB"]
     },
     {
       category: "Analytics & BI",
@@ -67,15 +67,26 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       category: "DevOps, Cloud & Management",
-      items: ["Git", "Docker", "AWS", "Jenkins", "Kafka", "APIGee", "JIRA", "Confluence"]
+      items: ["Git", "Docker", "AWS", "Azure", "Azure DevOps", "Jenkins", "Kafka", "RabbitMQ", "Azure Service Bus", "Claude AI-Assisted Development", "APIGee", "JIRA", "Confluence"]
     }
   ],
   experiences: [
     {
+      id: "btech",
+      company: "Bukit Teknologi Digital (BTech)",
+      role: "Software Engineer",
+      period: "September 2026 – January 2027",
+      highlights: [
+        "Responsible for Digiman+, a multi-tenant Digital Asset Management application used by mining companies such as BUMA.",
+        "Develop backend services for maintenance planning and maintenance execution using C#, .NET 10 and Azure."
+      ],
+      techStack: [".NET 10", "C#", "Azure", "SQL Server", "Cosmos DB", "Redis", "REST", "Azure API Management", "Azure DevOps", "Claude AI-Assisted Development"]
+    },
+    {
       id: "vlink",
       company: "VLink Consulting",
       role: "Senior Software Engineer (Bank Mandiri)",
-      period: "May 2025 – Present",
+      period: "May 2025 – May 2026",
       highlights: [
         "Optimized payout settlement batch scheduler, reducing processing time from >1 hour to under ~1 minute for ~155,000 records by resolving performance bottlenecks and improving query efficiency.",
         "Developed multi-outlet, multi-account registration feature, enabling merchants to seamlessly manage multiple business outlets with distinct bank account linkages.",
