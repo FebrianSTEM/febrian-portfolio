@@ -71,7 +71,7 @@ export const Header: React.FC = () => {
             {/* Download Real CV Button */}
             <a
               href={PORTFOLIO_DATA.personal.cvFileUrl}
-              download="CV_Muhammad_Febrian_Maulana_2026.pdf"
+              download="CV_Muhammad_Febrian_Maulana_2027.pdf"
               className="flex items-center gap-2 px-4 py-2.5 rounded-lg bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white text-sm font-semibold shadow-lg shadow-blue-600/30 hover:shadow-blue-500/50 transition-all hover:-translate-y-0.5 active:translate-y-0"
             >
               <Download className="w-4 h-4" />
@@ -83,7 +83,7 @@ export const Header: React.FC = () => {
           <div className="flex md:hidden items-center gap-2">
             <a
               href={PORTFOLIO_DATA.personal.cvFileUrl}
-              download="CV_Muhammad_Febrian_Maulana_2026.pdf"
+              download="CV_Muhammad_Febrian_Maulana_2027.pdf"
               className="p-2 rounded-lg bg-blue-600 text-white text-xs font-medium flex items-center gap-1"
             >
               <Download className="w-3.5 h-3.5" />

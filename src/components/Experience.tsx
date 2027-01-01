@@ -4,7 +4,7 @@ import { PORTFOLIO_DATA } from '../data/portfolioData';
 import { Calendar, MapPin, CheckCircle2, ChevronRight, Briefcase } from 'lucide-react';
 
 export const Experience: React.FC = () => {
-  const [expandedId, setExpandedId] = useState<string>('vlink');
+  const [expandedId, setExpandedId] = useState<string>('btech');
 
   return (
     <section id="experience" className="py-20 px-4 sm:px-6 lg:px-8 relative border-t border-slate-900 bg-slate-950/40">
